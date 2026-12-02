@@ -1,0 +1,1119 @@
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400&display=swap");
+
+/* ---------- 1. Змінні ---------- */
+:root {
+  --color-primary: #dc6e17;
+  --color-secondary: #ffc976;
+  --color-bg: #050b1b;
+  --color-text-dark: #000915;
+  --font-main: "Unbounded", Arial, sans-serif;
+  --anim-duration: 0.6s;
+  --trans-duration: 0.3s;
+}
+
+/* ---------- 2. База ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  font-weight: 400;
+  color: var(--color-secondary);
+  background-color: var(--color-bg);
+}
+
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+address { font-style: normal; }
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+.button {
+  display: inline-block;
+  font-family: var(--font-main);
+  text-align: center;
+  color: var(--color-text-dark);
+  background-color: var(--color-primary);
+  border: 1px solid #000000;
+  border-radius: 45px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button:hover {
+  background-color: #f08a35;
+  transform: translateY(-2px);
+}
+
+/* ---------- 3. Хедер ---------- */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(1, 2, 7, 0.34);
+  z-index: 10;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 91px;
+}
+
+.logo__img {
+  width: 208px;
+  height: 77px;
+  object-fit: contain;
+}
+
+.nav-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.burger {
+  display: none;
+  position: relative;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.burger span,
+.burger span::before,
+.burger span::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-secondary);
+  border-radius: 2px;
+  transition: transform 0.25s ease, background 0.25s ease, top 0.25s ease;
+}
+
+.burger span {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.burger span::before {
+  top: -8px;
+}
+
+.burger span::after {
+  top: 8px;
+}
+
+.nav-toggle:focus-visible + .burger {
+  outline: 3px solid var(--color-primary); 
+  outline-offset: 6px; 
+  border-radius: 3px;
+}
+
+.nav-toggle:checked ~ .burger span {
+  background: transparent;
+}
+
+.nav-toggle:checked ~ .burger span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.nav-toggle:checked ~ .burger span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav__phone { display: block; color: var(--color-secondary); }
+.nav__phone:hover { color: var(--color-primary); }
+.nav__phone-icon { display: block; width: 32px; height: 32px; }
+.nav__link { font-size: 16px; }
+.nav__link:hover { color: var(--color-primary); }
+
+.header__btn {
+  padding: 11px 25px;
+  font-size: 20px;
+  border: none;
+  border-radius: 30px;
+}
+
+/* ---------- 4. Головний екран ---------- */
+.hero {
+  min-height: 100vh; 
+  display: flex;
+  align-items: center;
+  padding-top: 91px;
+  background:
+    linear-gradient(180deg, rgba(1, 2, 7, 0.2) 0%, var(--color-bg) 100%) bottom / 100% 194px no-repeat,
+    url("../img/hero.jpg") center / cover no-repeat;
+}
+
+.hero__container {
+  width: 100%;
+}
+
+.hero__title,
+.hero__tagline {
+  max-width: 804px;
+  font-size: 90px;
+  font-weight: 400;
+  line-height: 79px;
+}
+
+.hero__subtitle {
+  display: block;
+  font-size: 60px;
+}
+
+.hero__tagline {
+  margin-top: 40px;
+  margin-bottom: 80px;
+  font-size: 40px;
+}
+
+.hero__btn {
+  width: 345px;
+  padding: 12px 0;
+  font-size: 24px;
+}
+
+/* ---------- 5. Палаючі тури ---------- */
+.hot-tours { padding: 80px 0; }
+
+.section-title {
+  margin-bottom: 70px;
+  font-size: 48px;
+  font-weight: 400;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.hot-tours__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px 96px;
+}
+
+.tour-card {
+  flex: 1 1 300px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.tour-card__image-wrapper {
+  height: 272px;
+  margin-bottom: 22px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 0 30px 5px rgba(220, 110, 23, 0.6);
+}
+
+.tour-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tour-card:hover .tour-card__img {
+  transform: scale(1.08);
+}
+
+.tour-card__title,
+.tour-card__info {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.tour-card__info {
+  margin-top: auto;
+}
+
+/* ---------- 6. Чому саме ми ---------- */
+.why-us {
+  padding: 57px 0 110px;
+  background:
+    linear-gradient(rgba(5, 11, 27, 0.29), rgba(5, 11, 27, 0.29)),
+    url("../img/why-bg.jpg") center / cover no-repeat;
+}
+
+.why-us__title { font-size: 48px; font-weight: 400; text-align: center; }
+
+.why-us__subtitle {
+  max-width: 802px;
+  margin: 0 auto 86px;
+  font-size: 20px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.why-us__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 98px 154px;
+}
+
+.feature-card {
+  flex: 1 1 400px;
+  min-height: 274px;
+  padding: 50px 48px;
+  text-align: center;
+  background-color: rgba(5, 11, 27, 0.5);
+  border: 1px solid var(--color-secondary);
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-card__title {
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--color-primary);
+}
+
+.feature-card__text { font-size: 18px; font-weight: 200; line-height: 1.4; }
+
+/* ---------- 7. Відгуки ---------- */
+.reviews { padding-bottom: 112px; }
+
+.reviews__ticker {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 31px;
+}
+
+.reviews__ticker-logo { width: 16.6%; height: 89px; object-fit: contain; }
+
+.reviews__title { font-size: 48px; font-weight: 400; text-align: center; }
+.reviews__subtitle { margin-bottom: 43px; font-size: 18px; text-align: center; }
+
+.reviews__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 102px;
+}
+
+.review-card {
+  flex: 1 1 400px;
+  min-height: 467px;
+  padding: 42px 48px;
+  color: var(--color-bg);
+  background-color: var(--color-secondary);
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.review-card__rating {
+  margin-bottom: 29px;
+  font-size: 43px;
+  letter-spacing: 6px;
+  color: var(--color-primary);
+}
+
+.review-card__quote { font-size: 18px; font-weight: 300; line-height: 1.4; }
+
+.review-card__author {
+  margin-top: auto;
+  padding-top: 25px;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.review-card__name { font-weight: 400; }
+
+.reviews__actions { margin-top: 45px; text-align: center; }
+
+.reviews__btn {
+  width: 345px;
+  padding: 11px 0;
+  font-size: 24px;
+  color: #000000;
+  background-color: var(--color-secondary);
+}
+
+.reviews__btn:hover { background-color: #ffd899; }
+
+/* ---------- 8. Форма заявки ---------- */
+.request {
+  padding: 61px 0 69px;
+  background: url("../img/form-bg.jpg") center / cover no-repeat;
+}
+
+.request__title,
+.request__subtitle {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.request__card {
+  max-width: 702px;
+  margin: 62px auto 0;
+  padding: 40px 64px 33px;
+  background-color: var(--color-bg);
+  border-radius: 25px;
+  box-shadow: 0 4px 35px var(--color-secondary);
+}
+
+.request__form-title { margin-bottom: 8px; font-size: 24px; font-weight: 400; }
+.form-group { margin-bottom: 18px; }
+
+.form-group__label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.form-group__input,
+.form-group__textarea {
+  width: 100%;
+  padding: 0 18px;
+  font-family: var(--font-main);
+  font-size: 14px;
+  color: var(--color-bg);
+  background-color: rgba(255, 201, 118, 0.7);
+  border: 1px solid var(--color-primary);
+  border-radius: 25px;
+}
+
+.form-group__input { height: 36px; }
+.form-group__textarea { height: 74px; padding-top: 10px; resize: none; }
+
+.form-group__input:focus,
+.form-group__textarea:focus {
+  outline: none;
+  border-color: var(--color-secondary);
+}
+
+.request__submit-btn {
+  display: block;
+  width: 345px;
+  margin: 27px auto 0;
+  padding: 13px 0;
+  font-size: 20px;
+  color: var(--color-bg);
+}
+
+/* ---------- Стилі для елементів форми ---------- */
+
+/* Стиль для випадаючого списку */
+.form-group__select {
+  appearance: none; 
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2305091b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 16px;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+/* Стилі для групи радіокнопок */
+.form-group__fieldset {
+  border: none; 
+  padding: 0;
+  margin: 0 0 18px 0;
+}
+
+.form-group__fieldset legend {
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+/* Стилі для самої радіокнопки та її тексту */
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--color-secondary);
+}
+
+.radio-input {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  margin: 0;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+}
+
+.radio-input::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+}
+
+.radio-input:checked::before {
+  transform: scale(1);
+}
+
+/* Стилі для чекбоксу згоди */
+.form-group__checkbox {
+  margin-bottom: 24px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.form-group__input:user-invalid,
+.form-group__textarea:user-invalid {
+  border-color: #E5484D;
+}
+
+.checkbox-input {
+  appearance: none;
+  flex-shrink: 0; 
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-primary);
+  border-radius: 4px;
+  margin-top: 2px;
+  display: grid;
+  place-content: center;
+  cursor: pointer;
+}
+
+.checkbox-input::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  transform: scale(0);
+  transition: 120ms transform ease-in-out;
+  background-color: var(--color-primary);
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.checkbox-input:checked::before {
+  transform: scale(1);
+}
+
+/* ---------- 9. Футер ---------- */
+.footer {
+  color: #000000;
+  background: linear-gradient(180deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+}
+
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 277px;
+}
+
+.footer__logo-img { width: 292px; height: 108px; object-fit: contain; }
+.footer__col { font-size: 18px; line-height: 22px; }
+
+.footer__item-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.footer__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  color: var(--color-bg);
+}
+
+.footer__heading { font-size: 18px; font-weight: 400; }
+
+.footer__list,
+.footer__email-block,
+.footer__address {
+  margin-left: 46px;
+}
+
+.footer__email-block { margin-top: 22px; }
+.footer__label, .footer__city, .footer__street { display: block; }
+.footer__city-block { margin-bottom: 22px; }
+.footer__link:hover { text-decoration: underline; }
+
+.socials-list {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.socials-list__link {
+  display: block;
+  color: var(--color-bg);
+}
+
+.socials-list__link:hover { opacity: 0.7; }
+.socials-list__icon { display: block; width: 42px; height: 42px; }
+
+/* МОДУЛЬ 03: АДАПТИВНІСТЬ ТА БУРГЕР-МЕНЮ */
+
+/* ---------- Планшети та невеликі ноутбуки (до 900px) ---------- */
+@media (max-width: 900px) {
+  
+  .burger {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 91px;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-bg);
+    padding: 20px 0 30px;
+    display: none;
+    border-bottom: 1px solid var(--color-primary);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+  }
+
+  .nav-toggle:checked ~ .nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+  }
+
+  .hero__title { font-size: 60px; line-height: 1.1; }
+  .hero__subtitle { font-size: 40px; }
+  .hero__tagline { font-size: 24px; margin-top: 20px; margin-bottom: 40px; }
+  .container { padding: 0 40px; }
+
+  .hot-tours__grid,
+  .why-us__grid,
+  .reviews__grid {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .feature-card {
+    flex: auto;
+    min-height: auto;
+    padding: 35px 24px;
+  }
+
+  .footer__container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px; 
+    padding: 50px 0;
+  }
+
+  .footer__contacts { order: 1; }
+  .footer__locations { order: 2; }
+  .footer__socials { order: 3; }
+  .footer__logo-block { 
+    order: 4;
+    margin-top: 10px; 
+  }
+
+  .footer__item-header {
+    justify-content: center;
+  }
+
+  .footer__list,
+  .footer__email-block,
+  .footer__address {
+    margin-left: 0;
+  }
+}
+
+/* ---------- Смартфони (до 600px) ---------- */
+@media (max-width: 600px) {
+
+  .container { padding: 0 16px; } 
+
+  .hero__title { font-size: 36px; line-height: 1.2; }
+  .hero__subtitle { font-size: 24px; }
+  .hero__tagline { font-size: 18px; margin-bottom: 30px; }
+
+  .section-title, 
+  .why-us__title, 
+  .reviews__title { font-size: 28px; }
+
+  .request__title, 
+  .request__subtitle { font-size: 22px; }
+
+  .hero__btn,
+  .reviews__btn,
+  .request__submit-btn,
+  .header__btn {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .tour-card__title, 
+  .tour-card__info { font-size: 20px; line-height: 26px; }
+
+  .request__card {
+    padding: 30px 20px;
+  }
+
+  .feature-card {
+    min-height: auto;
+    padding: 30px 20px;
+  }
+
+  .footer__list,
+  .footer__email-block,
+  .footer__address {
+    margin-left: 0;
+  }
+
+  .reviews__ticker { flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .reviews__ticker-logo { width: 30%; height: 50px; }
+}
+
+/* ---------- Секція з фоновим відео ---------- */
+.video-atmosphere {
+  position: relative;
+  overflow: hidden;
+  padding: 140px 0;
+  text-align: center;
+}
+
+/* Відео на задньому плані */
+.video-atmosphere__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.video-atmosphere::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #050b1ba6; 
+  z-index: 1;
+}
+
+.video-atmosphere__inner {
+  position: relative;
+  z-index: 2;
+  color: #ffc976; 
+}
+
+.video-atmosphere__title {
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.video-atmosphere__text {
+  font-size: 20px;
+  font-weight: 200;
+  line-height: 1.4;
+  margin: 0 auto 40px;
+  max-width: 600px;
+}
+
+.video-atmosphere__btn {
+  width: 300px;
+  padding: 12px 0;
+  font-size: 20px;
+}
+
+/* Доступність: якщо в системі увімкнено зменшення руху*/
+@media (prefers-reduced-motion: reduce) {
+  .video-atmosphere__media {
+    display: none;
+  }
+  .video-atmosphere {
+    background: url("../img/poster_sea.webp") center / cover no-repeat;
+  }
+}
+
+/* Адаптивність для планшетів (до 900px) */
+@media (max-width: 900px) {
+  .video-atmosphere { padding: 100px 0; }
+  .video-atmosphere__title { font-size: 36px; }
+  .video-atmosphere__text { font-size: 18px; }
+}
+
+/* Адаптивність для смартфонів (до 600px) */
+@media (max-width: 600px) {
+  .video-atmosphere { padding: 80px 0; }
+  .video-atmosphere__title { font-size: 28px; }
+  .video-atmosphere__text { font-size: 16px; }
+  .video-atmosphere__btn { width: 100%; }
+}
+
+
+/* ---------- ТАБЛИЦЯ ПАРКІВ РОЗВАГ ---------- */
+
+/* Секція з таблицею */
+.prices {
+  padding: 80px 0 100px;
+}
+
+/* Контейнер, який дозволяє таблиці скролитися на телефонах */
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid rgba(255, 201, 118, 0.3); 
+  border-radius: 16px;
+  box-shadow: 0 4px 35px rgba(255, 201, 118, 0.1);
+}
+
+/* Налаштування самої таблиці */
+.tour-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+/* Підпис під таблицею */
+.tour-table caption {
+  caption-side: bottom;
+  padding: 16px 24px;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--color-secondary);
+  text-align: left;
+  opacity: 0.7;
+}
+
+/* Шапка таблиці (стовпчики) */
+.tour-table thead th {
+  background-color: var(--color-primary); 
+  color: var(--color-bg); 
+  padding: 18px 24px;
+  font-size: 15px;
+  font-weight: 400;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.tour-table tbody td,
+.tour-table tbody th {
+  padding: 20px 24px;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(255, 201, 118, 0.1);
+  font-size: 16px;
+  color: var(--color-secondary);
+  text-align: left; 
+  font-weight: 400;
+}
+
+/* Блок з описом парку в першій колонці */
+.tour-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 350px;
+}
+
+/* Назва парку */
+.tour-cell__title {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-primary);
+}
+
+/* Місто та країна */
+.tour-cell__subtitle {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--color-secondary);
+  opacity: 0.8;
+}
+
+/* Короткий опис парку */
+.tour-cell__desc {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 200;
+  line-height: 1.4;
+  color: var(--color-secondary);
+  opacity: 0.8;
+}
+
+/* Ціна туру */
+.tour-table tbody td.tour-cell__price {
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+/* Підсвітка рядка при наведенні мишкою */
+.tour-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.tour-table tbody tr:hover {
+  background-color: rgba(255, 201, 118, 0.08);
+}
+
+/* Смужки через рядок */
+.tour-table tbody tr:nth-child(even) {
+  background-color: rgba(255, 201, 118, 0.03);
+}
+
+
+/* ---------- МОДУЛЬ 06: БЛОК З ЦІНАМИ ---------- */
+.pricing {
+  padding: 80px 0;
+}
+
+.pricing__subtitle {
+  max-width: 700px;
+  margin: -50px auto 50px; 
+  font-size: 18px;
+  font-weight: 300;
+  text-align: center;
+  color: var(--color-secondary);
+  opacity: 0.8;
+}
+
+.pricing__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.pricing-card {
+  flex: 1 1 300px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 30px;
+  background-color: rgba(255, 201, 118, 0.05); 
+  border: 1px solid rgba(255, 201, 118, 0.2);
+  border-radius: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--color-primary);
+  box-shadow: 0 10px 30px rgba(220, 110, 23, 0.15);
+}
+
+.pricing-card--featured {
+  border: 2px solid var(--color-primary);
+  background-color: rgba(220, 110, 23, 0.08);
+  box-shadow: 0 0 30px rgba(220, 110, 23, 0.2);
+}
+
+.pricing-card__badge {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 20px;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-dark);
+  background-color: var(--color-primary);
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.pricing-card__title {
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-secondary);
+}
+
+.pricing-card__price {
+  margin-bottom: 30px;
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.pricing-card__list {
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pricing-card__item {
+  position: relative;
+  padding-left: 24px;
+  font-size: 16px;
+  font-weight: 200;
+  line-height: 1.4;
+  color: var(--color-secondary);
+}
+
+.pricing-card__item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+
+.pricing-card__footer {
+  margin-top: auto; 
+}
+
+.pricing-card__btn {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 18px;
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pricing-card__btn:hover {
+  background-color: var(--color-primary);
+  color: var(--color-text-dark);
+}
+
+.pricing-card__btn--filled {
+  background-color: var(--color-primary);
+  color: var(--color-text-dark);
+}
+
+.pricing-card__btn--filled:hover {
+  background-color: #f08a35;
+  color: var(--color-text-dark);
+}
+
+/* ---------- Адаптивність для блоку цін ---------- */
+@media (max-width: 900px) {
+  .pricing__subtitle {
+    margin-top: -30px;
+    margin-bottom: 40px;
+  }
+  
+  .pricing-card {
+    flex: 1 1 100%;
+  }
+  
+  .pricing-card--featured {
+    transform: scale(1); 
+  }
+}
+
+
+/* ---------- МОДУЛЬ 07: АНІМАЦІЇ ТА ПЕРЕХОДИ ---------- */
+
+/* 1. Збільшення фото в картках турів */
+.tour-card__img {
+  transition: transform var(--trans-duration) ease;
+}
+
+.tour-card:hover .tour-card__img {
+  transform: scale(1.08);
+}
+
+/* 2. Плавне підняття карток (Послуги, Відгуки, Тури) */
+.feature-card,
+.review-card,
+.tour-card {
+  transition: transform var(--trans-duration) ease, box-shadow var(--trans-duration) ease;
+}
+
+.feature-card:hover,
+.review-card:hover,
+.tour-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Для центральної картки тарифів (з Модуля 6) */
+.pricing-card--featured:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+/* 3. Власна анімація появи головного екрану (@keyframes) */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.hero__title {
+  animation: fade-up var(--anim-duration) ease-out both;
+}
+
+.hero__tagline {
+  animation: fade-up var(--anim-duration) ease-out 0.15s both; 
+}
+
+.hero__btn {
+  animation: fade-up var(--anim-duration) ease-out 0.3s both; 
+}
+
+/* 4. Доступність: вимикаємо анімації для тих, кому вони заважають */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --anim-duration: 0.01ms;
+    --trans-duration: 0.01ms;
+  }
+}

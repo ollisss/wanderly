@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Туристична агенція Wanderly. Палаючі тури, індивідуальний підхід та супровід 24/7. Знайдіть свою ідеальну подорож."
+    />
+    <title>Wanderly — туристична агенція</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ХЕДЕР -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="./" class="logo">
+          <img
+            src="img/logo.png"
+            alt="Логотип Wanderly"
+            class="logo__img"
+            width="208"
+            height="77"
+          />
+        </a>
+
+        <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+
+        <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+          <span></span>
+        </label>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item nav__item--phone">
+              <a
+                href="tel:+380968676767"
+                class="nav__phone"
+                aria-label="Подзвонити"
+              >
+                <svg
+                  class="nav__phone-icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"
+                  />
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    d="M15 3.5a6 6 0 0 1 5.5 5.5M14.6 6.8a2.8 2.8 0 0 1 2.6 2.6"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#hot-tours" class="nav__link">Палаючі тури</a>
+            </li>
+            <li class="nav__item">
+              <a href="#reviews" class="nav__link">Відгуки</a>
+            </li>
+            <li class="nav__item">
+              <a href="#request" class="button header__btn"
+                >Підібрати подорож</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ГОЛОВНИЙ ЕКРАН -->
+      <section class="hero">
+        <div class="container hero__container">
+          <h1 class="hero__title">
+            <span class="hero__subtitle">Туристична агенція</span>
+            Wanderly
+          </h1>
+          <p class="hero__tagline">Discover More. Live More.</p>
+          <a href="#request" class="button hero__btn">Знайти подорож</a>
+        </div>
+      </section>
+
+      <!-- ПАЛАЮЧІ ТУРИ -->
+      <section class="hot-tours" id="hot-tours">
+        <div class="container">
+          <h2 class="section-title hot-tours__title">Палаючі тури</h2>
+
+          <ul class="hot-tours__grid">
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/dubrovnik.jpg"
+                    alt="Дубровник"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Дубровник</h3>
+                <p class="tour-card__info">9350 ₴/5 днів</p>
+              </a>
+            </li>
+
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/italy.jpg"
+                    alt="Сонячна Італія"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Сонячна Італія</h3>
+                <p class="tour-card__info">9000 ₴/7 днів</p>
+              </a>
+            </li>
+
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/berlin.jpg"
+                    alt="Берлін"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Берлін</h3>
+                <p class="tour-card__info">8500 ₴/7 днів</p>
+              </a>
+            </li>
+
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/rome.jpg"
+                    alt="Рим"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Рим</h3>
+                <p class="tour-card__info">11300 ₴/6 днів</p>
+              </a>
+            </li>
+
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/corfu.jpg"
+                    alt="Корфу"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Корфу</h3>
+                <p class="tour-card__info">14800 ₴/6 днів</p>
+              </a>
+            </li>
+
+            <li class="tour-card">
+              <a href="#request" class="tour-card__link">
+                <div class="tour-card__image-wrapper">
+                  <img
+                    src="img/nice.jpg"
+                    alt="Ніцца"
+                    class="tour-card__img"
+                    width="362"
+                    height="272"
+                    loading="lazy"
+                  />
+                </div>
+                <h3 class="tour-card__title">Ніцца</h3>
+                <p class="tour-card__info">23600 ₴/9 днів</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ЧОМУ САМЕ МИ -->
+      <section class="why-us" id="why-us">
+        <div class="container">
+          <h2 class="why-us__title">Чому саме ми?</h2>
+          <p class="why-us__subtitle">
+            Wanderly — це ваш надійний партнер у світі подорожей
+          </p>
+
+          <div class="why-us__grid">
+            <article class="feature-card">
+              <h3 class="feature-card__title">Супровід 24/7 в одному чаті</h3>
+              <p class="feature-card__text">
+                Особистий менеджер на зв'язку в Telegram чи WhatsApp від моменту
+                збору валізи до повернення додому. Затримка рейсу чи питання
+                щодо поселення вирішуються без гарячих ліній і довгих очікувань.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 class="feature-card__title">
+                Готелі, перевірені на власному досвіді
+              </h3>
+              <p class="feature-card__text">
+                Не пропонуємо номери за гарними рендерами в інтернеті. 90%
+                готельної бази наші експерти тестують особисто: перевіряємо
+                чистоту, реальну відстань до моря та якість сервісу.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 class="feature-card__title">
+                Фіксована ціна без прихованих платежів
+              </h3>
+              <p class="feature-card__text">
+                Фінальна вартість у договорі включає всі туристичні збори,
+                податки, багаж і обов'язкове страхування. Жодних неприємних
+                сюрпризів чи обов'язкових доплат в аеропорту.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <h3 class="feature-card__title">
+                Індивідуальний таймінг без «галопом по Європах»
+              </h3>
+              <p class="feature-card__text">
+                Складаємо маршрути під ваш темп: додаємо перевірені локальні
+                ресторани без туристичних націнок, зручні години трансферів та
+                час на спокійний відпочинок.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+            <!-- БЛОК З ЦІНАМИ -->
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <h2 class="section-title">Оберіть свій формат подорожі</h2>
+          <p class="pricing__subtitle">
+            Ми підлаштуємо сервіс під ваші потреби. Оберіть базовий пакет або довіртеся нам повністю.
+          </p>
+
+          <div class="pricing__grid">
+            <!-- Базовий пакет -->
+            <article class="pricing-card">
+              <h3 class="pricing-card__title">Класична подорож</h3>
+              <div class="pricing-card__price">Гнучка ціна</div>
+              
+              <ul class="pricing-card__list">
+                <li class="pricing-card__item">Готовий перевірений тур</li>
+                <li class="pricing-card__item">Базова підтримка 24/7 у чаті</li>
+                <li class="pricing-card__item">Стандартне страхування</li>
+              </ul>
+
+              <div class="pricing-card__footer">
+                <a href="#request" class="button pricing-card__btn">Обрати пакет</a>
+              </div>
+            </article>
+
+            <!-- Максимальний пакет -->
+            <article class="pricing-card pricing-card--featured">
+              <div class="pricing-card__badge">Найпопулярніший</div>
+              
+              <h3 class="pricing-card__title">Повний супровід</h3>
+              <div class="pricing-card__price">Індивідуально</div>
+              
+              <ul class="pricing-card__list">
+                <li class="pricing-card__item">Індивідуальний маршрут під вас</li>
+                <li class="pricing-card__item">Персональний менеджер 24/7</li>
+                <li class="pricing-card__item">Пошук унікальних розваг та закладів на вимогу</li>
+                <li class="pricing-card__item">Сюрприз від агенції (фотозйомка в подорожі)</li>
+              </ul>
+
+              <div class="pricing-card__footer">
+                <a href="#request" class="button pricing-card__btn pricing-card__btn--filled">Обрати пакет</a>
+              </div>
+            </article>
+
+            <!-- Пакет для великої компанії -->
+            <article class="pricing-card">
+              <h3 class="pricing-card__title">Для великої компанії</h3>
+              <div class="pricing-card__price">Знижка за гурт</div>
+              
+              <ul class="pricing-card__list">
+                <li class="pricing-card__item">Групові спецтарифи на переліт</li>
+                <li class="pricing-card__item">Організація корпоративних івентів</li>
+                <li class="pricing-card__item">Супровід гіда на всіх етапах</li>
+                <li class="pricing-card__item">Гнучкий графік трансферів</li>
+              </ul>
+
+              <div class="pricing-card__footer">
+                <a href="#request" class="button pricing-card__btn">Обрати пакет</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- СЕКЦІЯ З ФОНОВИМ ВІДЕО -->
+      <section class="video-atmosphere">
+        <video
+          class="video-atmosphere__media"
+          src="img/video_sea.mp4"
+          poster="img/poster_sea.webp"
+          autoplay
+          muted
+          loop
+          playsinline
+          aria-hidden="true"
+        ></video>
+
+        <div class="container video-atmosphere__inner">
+          <h2 class="video-atmosphere__title">Відчуйте атмосферу подорожей</h2>
+          <p class="video-atmosphere__text">
+            Кожен кадр — це спогад, який чекає на вас. Почніть свою історію вже
+            сьогодні.
+          </p>
+          <a href="#request" class="button video-atmosphere__btn"
+            >Підібрати тур</a
+          >
+        </div>
+      </section>
+
+      <!-- ВІДГУКИ -->
+      <section class="reviews" id="reviews">
+        <div class="reviews__ticker">
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+          <img
+            src="img/logo.png"
+            alt=""
+            class="reviews__ticker-logo"
+            width="200"
+            height="89"
+          />
+        </div>
+
+        <div class="container">
+          <h2 class="reviews__title">Відгуки клієнтів</h2>
+          <p class="reviews__subtitle">
+            Що кажуть мандрівники, які довірили нам свій відпочинок
+          </p>
+
+          <div class="reviews__grid">
+            <figure class="review-card">
+              <div class="review-card__rating">★★★★★</div>
+              <blockquote class="review-card__quote">
+                «Організували складну подорож на гірськолижний курорт для
+                компанії з чотирьох людей: від трансферу з Варшави до скіпасів і
+                прокату спорядження. Жодних прихованих доплат — бюджет зійшовся
+                до копійки, як і обіцяли в договорі. Сервіс найвищого рівня!»
+              </blockquote>
+              <figcaption class="review-card__author">
+                <span class="review-card__name">Ярослав К.</span>
+                <span class="review-card__location"
+                  >· Дніпро · Австрія · Інсбрук</span
+                >
+              </figcaption>
+            </figure>
+
+            <figure class="review-card">
+              <div class="review-card__rating">★★★★★</div>
+              <blockquote class="review-card__quote">
+                «Бронювали вікенд на річницю. Маршрут склали просто бездоганно:
+                готель у самому серці старого міста, рекомендації камерних
+                ресторанів, де немає натовпів туристів, і чіткий таймінг.
+                Жодного стресу, тільки приємні враження та повний релакс.»
+              </blockquote>
+              <figcaption class="review-card__author">
+                <span class="review-card__name">Олена В.</span>
+                <span class="review-card__location">· Київ · Італія · Рим</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="reviews__actions">
+            <a href="#" class="button reviews__btn">Більше відгуків &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ТАБЛИЦЯ З ТУРАМИ ДЛЯ ДІТЕЙ -->
+      <section class="prices" id="prices">
+        <div class="container">
+          <h2 class="section-title">Найкращі парки розваг Європи</h2>
+
+          <!-- Обгортка для мобільної прокрутки -->
+          <div class="table-wrap">
+            <table class="price-table tour-table">
+              <caption>
+                Ціни вказані за одну особу. Час у дорозі розрахований з Києва
+                (автобус/авто).
+              </caption>
+
+              <thead>
+                <tr>
+                  <th scope="col">Парк розваг (Місто, Країна)</th>
+                  <th scope="col">Час у дорозі</th>
+                  <th scope="col">Квиток / день</th>
+                  <th scope="col">Тривалість</th>
+                  <th scope="col">Ціна туру</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <th scope="row">
+                    <div class="tour-cell">
+                      <span class="tour-cell__title">Energylandia</span>
+                      <span class="tour-cell__subtitle">Затор, Польща</span>
+                      <span class="tour-cell__desc"
+                        >Найбільший парк атракціонів у Польщі. Понад 100
+                        атракціонів для будь-якого віку.
+                      </span>
+                    </div>
+                  </th>
+                  <td>~12 год</td>
+                  <td>45 €</td>
+                  <td>3 дні</td>
+                  <td class="tour-cell__price">180 €</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">
+                    <div class="tour-cell">
+                      <span class="tour-cell__title">Tropical Islands</span>
+                      <span class="tour-cell__subtitle">Берлін, Німеччина</span>
+                      <span class="tour-cell__desc"
+                        >Найбільший тропічний аквапарк у Європі під куполом.
+                        Пальми, пісок та спека цілий рік.</span
+                      >
+                    </div>
+                  </th>
+                  <td>~18 год</td>
+                  <td>40 €</td>
+                  <td>4 дні</td>
+                  <td class="tour-cell__price">350 €</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">
+                    <div class="tour-cell">
+                      <span class="tour-cell__title">Europa-Park</span>
+                      <span class="tour-cell__subtitle">Руст, Німеччина</span>
+                      <span class="tour-cell__desc"
+                        >Другий за відвідуваністю парк у Європі. Неймовірні шоу
+                        та тематичні зони країн світу.</span
+                      >
+                    </div>
+                  </th>
+                  <td>~21 год</td>
+                  <td>55 €</td>
+                  <td>5 днів</td>
+                  <td class="tour-cell__price">480 €</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">
+                    <div class="tour-cell">
+                      <span class="tour-cell__title">Disneyland Paris</span>
+                      <span class="tour-cell__subtitle">Париж, Франція</span>
+                      <span class="tour-cell__desc"
+                        >Казка наяву. Два парки з улюбленими героями, паради та
+                        неймовірні феєрверки.</span
+                      >
+                    </div>
+                  </th>
+                  <td>~27 год</td>
+                  <td>65 €</td>
+                  <td>5 днів</td>
+                  <td class="tour-cell__price">650 €</td>
+                </tr>
+
+                <tr>
+                  <th scope="row">
+                    <div class="tour-cell">
+                      <span class="tour-cell__title">PortAventura World</span>
+                      <span class="tour-cell__subtitle"
+                        >Барселона, Іспанія</span
+                      >
+                      <span class="tour-cell__desc"
+                        >Найкращий парк для екстремалів та сімей з дітьми.
+                        Сонце, море та круті гірки.</span
+                      >
+                    </div>
+                  </th>
+                  <td>~35 год (або літак)</td>
+                  <td>50 €</td>
+                  <td>6 днів</td>
+                  <td class="tour-cell__price">750 €</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ФОРМА ЗАЯВКИ -->
+      <section class="request" id="request">
+        <div class="container">
+          <h2 class="request__title">Не можеш визначитися з напрямком?</h2>
+          <p class="request__subtitle">Пройди тест і ми зв'яжемося з тобою!</p>
+
+          <div class="request__card">
+            <h3 class="request__form-title">Залиште заявку</h3>
+
+            <form
+              class="request__form"
+              action="https://formspree.io/f/xbggqabv"
+              method="post"
+            >
+              <input
+                type="hidden"
+                name="_subject"
+                value="Нова заявка з сайту Wanderly"
+              />
+
+              <!-- Пастка для ботів -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px">
+
+              <!-- Випадаючий список -->
+              <div class="form-group">
+                <label for="destination" class="form-group__label">
+                  Куди хочеться: море, екскурсії, гори чи ще не визначилися?
+                </label>
+                <select
+                  id="destination"
+                  name="destination"
+                  class="form-group__input form-group__select"
+                >
+                  <option value="">Оберіть варіант</option>
+                  <option value="sea">Море</option>
+                  <option value="excursions">Екскурсії</option>
+                  <option value="mountains">Гори</option>
+                  <option value="undecided">Ще не визначився(лася)</option>
+                </select>
+              </div>
+
+              <!-- Радіокнопки -->
+              <fieldset class="form-group form-group__fieldset">
+                <legend class="form-group__label">
+                  З ким плануєте подорож?
+                </legend>
+
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="travelers"
+                    value="solo"
+                    class="radio-input"
+                  />
+                  <span class="radio-text">Соло-подорож</span>
+                </label>
+
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="travelers"
+                    value="couple"
+                    class="radio-input"
+                  />
+                  <span class="radio-text">Романтична подорож удвох</span>
+                </label>
+
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="travelers"
+                    value="friends"
+                    class="radio-input"
+                  />
+                  <span class="radio-text">Подорож з другом/подругою</span>
+                </label>
+
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="travelers"
+                    value="family"
+                    class="radio-input"
+                  />
+                  <span class="radio-text">Сімейна подорож</span>
+                </label>
+
+                <label class="radio-label">
+                  <input
+                    type="radio"
+                    name="travelers"
+                    value="company"
+                    class="radio-input"
+                  />
+                  <span class="radio-text">Для великої компанії</span>
+                </label>
+              </fieldset>
+
+              <!-- Ім'я-->
+              <div class="form-group">
+                <label for="user-name" class="form-group__label"
+                  >Ваше ім'я*
+                  </label>
+                <input
+                  type="text"
+                  id="user-name"
+                  name="name"
+                  class="form-group__input"
+                  required
+                />
+              </div>
+
+              <!-- Телефон -->
+                            <div class="form-group">
+                <label for="user-phone" class="form-group__label">Ваш номер телефону*</label>
+                <!-- Ось цей рядок ми замінили: додали pattern та title -->
+                <input type="tel" id="user-phone" name="phone" class="form-group__input" 
+                       placeholder="+38 (0__) ___-__-__" 
+                       pattern="\+?[0-9]{10,13}" 
+                       title="Введіть номер у форматі +380971234567" required />
+              </div>
+
+              <!-- Пошта -->
+              <div class="form-group">
+                <label for="user-email" class="form-group__label">Email*</label>
+                <input
+                  type="email"
+                  id="user-email"
+                  name="email"
+                  class="form-group__input"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+
+              <!-- Повідомлення -->
+              <div class="form-group">
+                <label for="user-message" class="form-group__label"
+                  >Повідомлення</label
+                >
+                <textarea
+                  id="user-message"
+                  name="message"
+                  rows="4"
+                  class="form-group__textarea"
+                ></textarea>
+              </div>
+
+              <!-- Чекбокс -->
+              <div class="form-group form-group__checkbox">
+                <label class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    name="agree"
+                    required
+                    class="checkbox-input"
+                  />
+                  <span class="checkbox-text"
+                    >Погоджуюсь на обробку персональних даних</span
+                  >
+                </label>
+              </div>
+
+              <button type="submit" class="button request__submit-btn">
+                Надіслати заявку
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ФУТЕР -->
+    <footer class="footer" id="contacts">
+      <div class="container footer__container">
+        <div class="footer__logo-block">
+          <a href="./" class="logo footer__logo">
+            <img
+              src="img/logo.png"
+              alt="Логотип Wanderly"
+              class="footer__logo-img"
+              width="292"
+              height="108"
+            />
+          </a>
+        </div>
+
+        <div class="footer__col footer__contacts">
+          <div class="footer__item-header">
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+                d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                d="M15 3.5a6 6 0 0 1 5.5 5.5M14.6 6.8a2.8 2.8 0 0 1 2.6 2.6"
+              />
+            </svg>
+            <h4 class="footer__heading">Контакти:</h4>
+          </div>
+          <ul class="footer__list">
+            <li>
+              <a href="tel:+380968676767" class="footer__link"
+                >(096) 867 67 67</a
+              >
+            </li>
+            <li>
+              <a href="tel:+380957676778" class="footer__link"
+                >(095) 767 67 78</a
+              >
+            </li>
+          </ul>
+
+          <div class="footer__email-block">
+            <span class="footer__label">Email:</span>
+            <a href="mailto:wanderly@gmail.com" class="footer__link"
+              >wanderly@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <div class="footer__col footer__locations">
+          <div class="footer__item-header">
+            <svg class="footer__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                d="M12 22s7-6.6 7-12.5a7 7 0 1 0-14 0C5 15.4 12 22 12 22Z"
+              />
+              <circle
+                cx="12"
+                cy="9.5"
+                r="2.6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+            </svg>
+            <h4 class="footer__heading">Адреса:</h4>
+          </div>
+          <address class="footer__address">
+            <div class="footer__city-block">
+              <span class="footer__city">м. Львів</span>
+              <span class="footer__street">Вул. Мечникова 67</span>
+            </div>
+            <div class="footer__city-block">
+              <span class="footer__city">м. Київ</span>
+              <span class="footer__street">Вул. Володимирська 28</span>
+            </div>
+          </address>
+        </div>
+
+        <div class="footer__col footer__socials">
+          <ul class="socials-list">
+            <li class="socials-list__item">
+              <a href="#" class="socials-list__link" aria-label="YouTube">
+                <svg
+                  class="socials-list__icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="2"
+                    y="5"
+                    width="20"
+                    height="14"
+                    rx="4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                    d="M10 9v6l5-3-5-3Z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="socials-list__item">
+              <a href="#" class="socials-list__link" aria-label="Telegram">
+                <svg
+                  class="socials-list__icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="11" fill="currentColor" />
+                  <!-- Виправлено колір літачка всередині, щоб він не був темним -->
+                  <path
+                    fill="var(--color-secondary)"
+                    d="m6 11.7 10.6-4.1c.5-.2.9.1.8.8l-1.8 8.5c-.1.6-.5.7-1 .5l-2.8-2-1.3 1.3c-.2.2-.3.3-.6.3l.2-2.9 5.2-4.7c.2-.2 0-.3-.3-.1l-6.5 4.1-2.8-.9c-.6-.2-.6-.6.1-.9Z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="socials-list__item">
+              <a href="#" class="socials-list__link" aria-label="Instagram">
+                <svg
+                  class="socials-list__icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
